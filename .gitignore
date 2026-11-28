@@ -1,0 +1,15 @@
+# 只收自建技能，第三方套件（anthropics/kdense/claude-scholar 等）不入库
+*
+!.gitignore
+!engdata-workbench/
+!engdata-workbench/**
+!kks-cabinet-enrich/
+!kks-cabinet-enrich/**
+!design-spec-check/
+!design-spec-check/**
+!file-workbench/
+!file-workbench/**
+!engineering/
+!engineering/**
+!skill-suites-workbench/
+!skill-suites-workbench/**
